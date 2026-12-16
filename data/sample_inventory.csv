@@ -1,0 +1,6 @@
+part_number,name,category,manufacturer,physical_qty,protected_safety_stock,unit_price,warehouse_location,bore_diameter_mm,outer_diameter_mm,width_mm,seal_type
+6205-2RS,Deep Groove Ball Bearing 6205-2RS,bearing,SKF,8,4,420,Bhosari Bay 2,25,52,15,2RS
+6306-2RS,Heavy Duty Ball Bearing 6306-2RS,bearing,NSK,6,2,690,Bhosari Bay 3,30,72,19,2RS
+MTR-7.5KW-IE3,3-Phase Induction Motor 7.5kW,motor,Siemens,2,1,24500,Electrical Store A,,,,
+SNS-IND-M12,Inductive Proximity Sensor M12,sensor,Omron,14,4,1150,Automation Rack 1,,,,
+VLV-SOL-24V,Hydraulic Solenoid Valve 24V,valve,Bosch,5,2,6200,Hydraulics Shelf B,6,,,
